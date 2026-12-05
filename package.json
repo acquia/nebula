@@ -22,7 +22,7 @@
     "tailwind-merge": "^3.5.0"
   },
   "devDependencies": {
-    "@drupal-canvas/cli": "^0.26.2",
+    "@drupal-canvas/cli": "^0.28.0",
     "@drupal-canvas/eslint-config": "^0.10.1",
     "@drupal-canvas/workbench": "^0.13.2",
     "@eslint/js": "^9.39.4",
